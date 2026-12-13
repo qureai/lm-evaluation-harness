@@ -1,1 +1,6 @@
-* @baberabb @lintangsutawika
+# Fallback ownership; existing rules below retain precedence.
+* @aayushostwal @alenabraham-qure @qure-aditya @anshulchauhan2103
+/.github/workflows/ @aayushostwal @alenabraham-qure @qure-aditya @anshulchauhan2103
+/CODEOWNERS @aayushostwal @alenabraham-qure @qure-aditya @anshulchauhan2103
+
+* @aayushostwal @alenabraham-qure @qure-aditya @anshulchauhan2103
